@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Slots per day",
+  "unit": "slots",
+  "fields": [
+   {
+    "label": "Open hours",
+    "default": 9.0
+   },
+   {
+    "label": "Minutes per slot",
+    "default": 45.0
+   }
+  ],
+  "expr": "a*60/b"
+ },
+ {
+  "name": "Booked share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Booked slots",
+    "default": 10.0
+   },
+   {
+    "label": "Total slots",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "No-show cost",
+  "unit": "\u20ac/week",
+  "fields": [
+   {
+    "label": "No-shows",
+    "default": 5.0
+   },
+   {
+    "label": "Average ticket (\u20ac)",
+    "default": 55.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Deposit protection",
+  "unit": "\u20ac secured",
+  "fields": [
+   {
+    "label": "Bookings",
+    "default": 40.0
+   },
+   {
+    "label": "Deposit (\u20ac)",
+    "default": 15.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Utilisation revenue",
+  "unit": "\u20ac/day",
+  "fields": [
+   {
+    "label": "Booked slots",
+    "default": 10.0
+   },
+   {
+    "label": "Price per slot (\u20ac)",
+    "default": 55.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Waitlist conversion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Waitlist booked",
+    "default": 9.0
+   },
+   {
+    "label": "Waitlist total",
+    "default": 25.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Lead time average",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Total lead days",
+    "default": 126.0
+   },
+   {
+    "label": "Bookings",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Cancellation rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Cancelled",
+    "default": 6.0
+   },
+   {
+    "label": "Total bookings",
+    "default": 46.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Overbooking guide",
+  "unit": "extra slots",
+  "fields": [
+   {
+    "label": "Slots",
+    "default": 12.0
+   },
+   {
+    "label": "No-show rate (%)",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Repeat booking rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Repeat clients",
+    "default": 28.0
+   },
+   {
+    "label": "Total clients",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Peak hour demand",
+  "unit": "requests",
+  "fields": [
+   {
+    "label": "Peak requests",
+    "default": 18.0
+   },
+   {
+    "label": "Peak slots",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Monthly booking revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Daily revenue (\u20ac)",
+    "default": 550.0
+   },
+   {
+    "label": "Open days",
+    "default": 22.0
+   }
+  ],
+  "expr": "a*b"
+ }
+]
